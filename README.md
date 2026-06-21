@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Startup Co-Founder
 
-## Getting Started
+An AI-powered startup advisor that helps founders validate ideas, analyze markets, discover competitors, and generate startup execution plans.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Idea Validation
+- Market Research
+- Competitor Analysis
+- Industry Trends
+- MVP Feature Suggestions
+- Product Roadmap Generation
+- Team Requirement Planning
+- Timeline Generation
+- PDF Upload Support
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Cohere AI
+- Tavily Search API
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Workflow
 
-## Learn More
+1. User enters startup idea
+2. AI validates idea
+3. Market research is generated
+4. Competitors are identified
+5. MVP roadmap is created
+6. Team requirements are suggested
+7. Timeline is generated
 
-To learn more about Next.js, take a look at the following resources:
+## Example Input
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Idea:
+AI-powered grocery delivery platform
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Target Market:
+India
 
-## Deploy on Vercel
+## Output
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Market Size
+- Competitors
+- Industry Trends
+- MVP Features
+- Roadmap
+- Team Structure
+- Timeline
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Author
+
+Ayush Shinde
+
+git add .
+git commit -m "Updated README"
+git push
